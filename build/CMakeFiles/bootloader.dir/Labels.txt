@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/Projects/Devlop_code/ESPs3_BME866/build/CMakeFiles/bootloader
+D:/Projects/Devlop_code/ESPs3_BME866/build/CMakeFiles/bootloader.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/CMakeFiles/bootloader-complete.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/Projects/Devlop_code/ESPs3_BME866/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
